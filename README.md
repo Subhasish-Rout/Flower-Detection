@@ -58,7 +58,7 @@ Flower Detection/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/flower-detection.git
+git clone https://github.com/Subhasish-Rout/flower-detection.git
 cd flower-detection
 ```
 
